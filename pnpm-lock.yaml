@@ -19,8 +19,8 @@ importers:
         specifier: ^26.6.12
         version: 26.6.12
       dts-paths:
-        specifier: ^2.2.2
-        version: 2.2.2(typescript@6.0.3)
+        specifier: ^2.2.3
+        version: 2.2.3(typescript@6.0.3)
       prettier:
         specifier: ^3.10.3
         version: 3.10.3
@@ -221,8 +221,8 @@ packages:
     resolution: {integrity: sha512-67xbBmHsLUybwUsV3GakzDq/IcaE7bdwqj3BVasf47RkxthHS8jWUTDVydoODGiIUJbsgqDlII9SAIA83YlfHQ==}
     engines: {node: 20 || >=22}
 
-  dts-paths@2.2.2:
-    resolution: {integrity: sha512-l165Tr6fdEQmqIA204vxR5S1YObUMPXmD6TCMTUKs1me3iJnDTcW97Chmfjmil2acJT0w8/Wa3eDO4BsHYj+PA==}
+  dts-paths@2.2.3:
+    resolution: {integrity: sha512-vV2ufMOuZom4/stIJiEur8q8dOWgBYy5Qkx8/DOoo1/xIzYiVhmJvJpzWZyFQh88d4a4WFyOrkRHir89s6YsUg==}
     peerDependencies:
       typescript: '>=5.0.0'
 
@@ -430,7 +430,7 @@ snapshots:
     dependencies:
       balanced-match: 4.0.4
 
-  dts-paths@2.2.2(typescript@6.0.3):
+  dts-paths@2.2.3(typescript@6.0.3):
     dependencies:
       magic-string: 1.4.5
       p-limit: 7.3.3
